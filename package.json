@@ -12,12 +12,12 @@
     "dev": "node --watch server.js",
     "build:countries": "node scripts/build-countries.js"
   },
-  "dependencies": {
-    "@sendgrid/mail": "^8.1.6",
-    "axios": "^1.12.2",
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "express": "^4.19.2",
-    "nedb-promises": "^6.2.3"
-  }
+ "dependencies": {
+  "@sendgrid/mail": "^8.1.6",
+  "axios": "^1.7.7",
+  "cors": "^2.8.5",
+  "dotenv": "^16.4.5",
+  "express": "^4.19.2",
+  "nedb-promises": "^6.2.3"
+}
 }
