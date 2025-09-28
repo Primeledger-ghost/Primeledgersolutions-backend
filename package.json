@@ -1,15 +1,10 @@
 {
   "name": "hopexpert-backend",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
-  "main": "server.js",
-  "engines": {
-    "node": ">=18 <23"
-  },
+  "main": "Server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js",
+    "start": "node Server.js",
     "build:countries": "node scripts/build-countries.js"
   },
   "dependencies": {
@@ -19,5 +14,8 @@
     "dotenv": "^16.4.5",
     "express": "^4.19.2",
     "nedb-promises": "^6.2.3"
+  },
+  "engines": {
+    "node": ">=18 <23"
   }
 }
